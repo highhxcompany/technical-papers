@@ -169,16 +169,8 @@ processPayment(() => {
 The message prints twice. If the callback performs a real side effect, duplicate execution could cause problems. This example only prints a message; it does not process a real payment.
 
 
-## 10. IoC vs callback hell
 
-| Inversion of Control | Callback hell |
-|---|---|
-| Delegating control of execution | Excessively nested callbacks |
-| Can occur with a single callback | Usually occurs with multiple nested callbacks |
-| A general programming principle | A code readability and maintenance problem |
-| Not inherently a problem | Often makes code difficult to maintain |
-
-## 11. Simple real-life analogy
+## 10. Simple real-life analogy
 
 Imagine ordering food at a restaurant and giving the waiter your phone number.
 
