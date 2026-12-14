@@ -168,32 +168,8 @@ processPayment(() => {
 
 The message prints twice. If the callback performs a real side effect, duplicate execution could cause problems. This example only prints a message; it does not process a real payment.
 
-## 10. How do Promises help?
 
-Promises provide a standardized way to handle asynchronous results.
-
-```javascript
-const task = new Promise((resolve) => {
-    resolve("Success");
-    resolve("Another success");
-});
-
-task.then((result) => {
-    console.log(result);
-});
-```
-
-Output:
-
-```text
-Success
-```
-
-A Promise settles only once. Subsequent attempts to resolve or reject it do not change its settled outcome.
-
-Promises help provide predictable callback scheduling, error propagation, and chaining. However, they do not eliminate IoC completely or guarantee that an external operation will finish. A Promise can remain pending indefinitely.
-
-## 11. IoC vs callback hell
+## 10. IoC vs callback hell
 
 | Inversion of Control | Callback hell |
 |---|---|
@@ -202,7 +178,7 @@ Promises help provide predictable callback scheduling, error propagation, and ch
 | A general programming principle | A code readability and maintenance problem |
 | Not inherently a problem | Often makes code difficult to maintain |
 
-## 12. Simple real-life analogy
+## 11. Simple real-life analogy
 
 Imagine ordering food at a restaurant and giving the waiter your phone number.
 
